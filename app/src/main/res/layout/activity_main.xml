@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#EAF2FF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- HEADER -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#2D6CDF"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:padding="24dp">
+
+            <ImageView
+                android:layout_width="110dp"
+                android:layout_height="110dp"
+                android:layout_marginBottom="12dp"
+                android:contentDescription="Foto Profil"
+                android:src="@drawable/foto_profile" />
+
+            <TextView
+                android:text="NOFITA RAHMA SABILLAH"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+            <TextView
+                android:text="Mahasiswa Fakultas Ilmu Komputer"
+                android:textSize="14sp"
+                android:textColor="#E0E0E0"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+        </LinearLayout>
+
+        <!-- CONTENT -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <!-- DATA PRIBADI -->
+            <TextView
+                android:text="DATA PRIBADI"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#2D6CDF"
+                android:layout_marginTop="8dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+            <TextView
+                android:text="Tempat, Tanggal Lahir : Malang / 21 Juli 2006\nJenis Kelamin : Perempuan\nAgama : Islam\nKewarganegaraan : Indonesia"
+                android:textColor="#333333"
+                android:layout_marginTop="6dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+            <!-- KONTAK -->
+            <TextView
+                android:text="KONTAK"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#2D6CDF"
+                android:layout_marginTop="24dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+            <TextView
+                android:text="0831 1450 0548\nnovikarahma542@gmail.com\nwww.linkedin.com/in/nofita-rahma-sabillah"
+                android:textColor="#333333"
+                android:layout_marginTop="6dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+            <!-- PROFIL -->
+            <TextView
+                android:text="PROFIL"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#2D6CDF"
+                android:layout_marginTop="24dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+            <TextView
+                android:text="Seorang Mahasiswa Fakultas Ilmu Komputer yang antusias serta berorientasi pada perkembangan keterampilan teknologi dan pemecahan masalah. Memiliki pengetahuan dasar di bidang pemrograman, desain, dan analisis data. Terbiasa bekerja dengan tekun, bersemangat belajar tinggi, dan mengasah kemampuan melalui tugas akademik dan kegiatan di kampus. Meskipun belum memiliki pengalaman profesional, telah siap untuk berkontribusi di lingkungan kerja dengan menerapkan keterampilan dan beradaptasi dengan cepat dalam tim."
+                android:textColor="#333333"
+                android:layout_marginTop="6dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+            <!-- RIWAYAT PENDIDIKAN -->
+            <TextView
+                android:text="RIWAYAT PENDIDIKAN"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#2D6CDF"
+                android:layout_marginTop="24dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+            <TextView
+                android:text="2024 - Sekarang\nUniversitas Brawijaya - Teknologi Informasi\n\n2021 - 2024\nSMA Negeri 9 Malang - MIPA"
+                android:textColor="#333333"
+                android:layout_marginTop="6dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+            <!-- PENGALAMAN -->
+            <TextView
+                android:text="PENGALAMAN"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#2D6CDF"
+                android:layout_marginTop="24dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+            <TextView
+                android:text="• Mendalami konsep-konsep pemrograman\n• Mengembangkan keterampilan dalam pemrograman\n• Merakit alat penyiram tanaman otomatis berbasis Arduino\n• Mengikuti seminar dan workshop pengembangan soft skill dan hard skill\n• Peserta Olimpiade Sains Nasional tingkat Kota Malang bidang Matematika\n• Meningkatkan keterampilan desain menggunakan PowerPoint\n• Melatih kerja sama tim melalui diskusi dan tugas kelompok"
+                android:textColor="#333333"
+                android:layout_marginTop="6dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+            <!-- SKILL -->
+            <TextView
+                android:text="SKILL"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#2D6CDF"
+                android:layout_marginTop="24dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+            <TextView
+                android:text="Bahasa Pemrograman : Java, Python\nAplikasi Desain : Figma, Canva\nBahasa : Indonesia (Utama), Inggris\nMicrosoft Office : Word, Excel, PowerPoint"
+                android:textColor="#333333"
+                android:layout_marginTop="6dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>
